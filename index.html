@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tania Ramzan | Professional Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      scroll-behavior: smooth;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Header -->
+  <header class="fixed w-full bg-white shadow-md z-50">
+    <div class="container mx-auto flex justify-between items-center py-4 px-6">
+      <a href="#home" class="text-2xl font-extrabold text-[#0b3d91]">Tania Ramzan</a>
+      <nav class="space-x-6 text-gray-700 font-medium hidden md:flex">
+        <a href="#about" class="hover:text-[#0b3d91]">About</a>
+        <a href="#projects" class="hover:text-[#0b3d91]">Projects</a>
+        <a href="#skills" class="hover:text-[#0b3d91]">Skills</a>
+        <a href="#contact" class="hover:text-[#0b3d91]">Contact</a>
+      </nav>
+      <button id="menu-btn" class="md:hidden focus:outline-none">
+        <svg class="w-6 h-6 text-gray-700" fill="none" stroke="currentColor" stroke-width="2"
+          viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+    <nav id="mobile-menu" class="hidden bg-white px-6 pb-4 md:hidden">
+      <a href="#about" class="block py-2 text-gray-700 hover:text-[#0b3d91]">About</a>
+      <a href="#projects" class="block py-2 text-gray-700 hover:text-[#0b3d91]">Projects</a>
+      <a href="#skills" class="block py-2 text-gray-700 hover:text-[#0b3d91]">Skills</a>
+      <a href="#contact" class="block py-2 text-gray-700 hover:text-[#0b3d91]">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="pt-24 bg-[#0b3d91] text-white text-center px-6 py-20">
+    <h1 class="text-5xl font-extrabold mb-4">Hi, I'm <span class="text-[#ffd700]">Tania Ramzan</span></h1>
+    <p class="text-xl max-w-2xl mx-auto mb-6 font-semibold">BS Mathematics Student | Aspiring Data Analyst & Programmer</p>
+    <a href="#projects" class="inline-block bg-[#ffd700] text-[#0b3d91] font-semibold px-8 py-3 rounded-full shadow-lg hover:bg-yellow-400 transition">See My Work</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="container mx-auto max-w-4xl px-6 py-16">
+    <h2 class="text-4xl font-bold text-[#0b3d91] mb-6 text-center">About Me</h2>
+    <p class="text-lg leading-relaxed text-gray-700">
+      I am Tania Ramzan, a BS Mathematics student with strong interest in both data analysis and programming. I enjoy exploring how data can be used to solve real-world problems.
+    </p>
+    <p class="mt-4 text-lg leading-relaxed text-gray-700">
+      My studies have strengthened my analytical thinking and problem-solving abilities, while programming allows me to apply these skills in practical ways. I am continuously learning new tools and techniques to grow as a data analyst and developer.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="bg-gray-100 py-16">
+    <div class="container mx-auto max-w-5xl px-6">
+      <h2 class="text-4xl font-bold text-[#0b3d91] mb-12 text-center">Projects</h2>
+      <div class="grid gap-8 md:grid-cols-2">
+        <!-- Project 1 -->
+        <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition">
+          <h3 class="text-2xl font-semibold mb-3 text-[#0b3d91]">Library Management System</h3>
+          <p class="text-gray-700 mb-4">
+            A Python-based system to manage library operations, including book borrowing, returning, and inventory management.
+          </p>
+          <p class="italic text-gray-600 mb-4">Features: Book inventory management, borrow/return system</p>
+          <p class="font-semibold mb-3">Tech Stack: Python</p>
+          <div class="flex space-x-4">
+            <a href="https://github.com/0334-1050391/Library-management-/blob/main/library_management_system.py" target="_blank" class="text-[#0b3d91] font-semibold hover:underline">GitHub</a>
+          </div>
+        </div>
+        <!-- Project 2 -->
+        <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition">
+          <h3 class="text-2xl font-semibold mb-3 text-[#0b3d91]">Calculator App</h3>
+          <p class="text-gray-700 mb-4">
+            A simple calculator application built to perform basic arithmetic operations with a user-friendly interface.
+          </p>
+          <p class="italic text-gray-600 mb-4">Features: Addition, Subtraction, Multiplication, Division</p>
+          <p class="font-semibold mb-3">Tech Stack: Python</p>
+          <div class="flex space-x-4">
+            <a href="https://github.com/0334-1050391/Calculator-App" target="_blank" class="text-[#0b3d91] font-semibold hover:underline">GitHub</a>
+          </div>
+        </div>
+        <!-- Project 3 -->
+        <div class="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition">
+          <h3 class="text-2xl font-semibold mb-3 text-[#0b3d91]">CASPAM Website</h3>
+          <p class="text-gray-700 mb-4">
+            A live website project demonstrating HTML, CSS, and web design skills. Includes interactive pages and modern layout.
+          </p>
+          <p class="italic text-gray-600 mb-4">Features: Responsive website, modern design</p>
+          <p class="font-semibold mb-3">Tech Stack: HTML, CSS</p>
+          <div class="flex space-x-4">
+            <a href="https://0334-1050391.github.io/CASPAM1/" target="_blank" class="text-[#0b3d91] font-semibold hover:underline">Live Demo</a>
+            <a href="https://github.com/0334-1050391" target="_blank" class="text-[#0b3d91] font-semibold hover:underline">GitHub</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="container mx-auto max-w-4xl px-6 py-16">
+    <h2 class="text-4xl font-bold text-[#0b3d91] mb-10 text-center">Skills</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <h3 class="text-2xl font-semibold text-[#0b3d91] mb-4">Programming & Technical</h3>
+        <ul class="list-disc list-inside text-gray-700 space-y-2">
+          <li>HTML, CSS, JavaScript</li>
+          <li>Python Programming</li>
+          <li>Data Analysis</li>
+          <li>Mathematics & Analytical Thinking</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-2xl font-semibold text-[#0b3d91] mb-4">Tools & Techniques</h3>
+        <ul class="list-disc list-inside text-gray-700 space-y-2">
+          <li>Microsoft Excel, Word, PowerPoint</li>
+          <li>Data Visualization & Basic EDA</li>
+          <li>Git & GitHub</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-2xl font-semibold text-[#0b3d91] mb-4">Soft Skills</h3>
+        <ul class="list-disc list-inside text-gray-700 space-y-2">
+          <li>Analytical & Problem Solving</li>
+          <li>Continuous Learning</li>
+          <li>Critical Thinking</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="bg-gray-100 py-16">
+    <div class="container mx-auto max-w-xl px-6 text-center">
+      <h2 class="text-4xl font-bold text-[#0b3d91] mb-6">Get In Touch</h2>
+      <p class="text-gray-700 mb-6">Feel free to reach out for collaborations or just a friendly hello!</p>
+      <div class="space-y-4 text-lg text-[#0b3d91] font-semibold">
+        <p>📧 Email: <a href="mailto:taniaramzanshujhabad@gmail.com" class="hover:underline">taniaramzanshujhabad@gmail.com</a></p>
+        <p>💻 GitHub: <a href="https://github.com/0334-1050391" target="_blank" class="hover:underline">github.com/0334-1050391</a></p>
+        <p>👥 Facebook: <a href="https://www.facebook.com/profile.php?id=61560127403625&mibextid=ZbWKwL" target="_blank" class="hover:underline">Facebook Profile</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t py-6 text-center text-gray-500 text-sm">
+    &copy; 2026 Tania Ramzan. All rights reserved.
+  </footer>
+
+  <script>
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
